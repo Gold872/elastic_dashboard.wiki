@@ -3,7 +3,6 @@ Elastic is a simple and modern dashboard for FRC teams. The UI meant to be easy 
 ![Example Layout](https://github.com/Gold872/elastic-dashboard/assets/91761103/18c63dd7-7c79-4f18-9d32-daea20d9d374)
 
 ## Getting Started
-- App navigation
-- Connecting to a robot
+- [App Navigation](https://github.com/Gold872/elastic-dashboard/wiki/App-Navigation)
+- Connecting to a Robot
 - Adding and customizing widgets
-- Saving & loading layouts
