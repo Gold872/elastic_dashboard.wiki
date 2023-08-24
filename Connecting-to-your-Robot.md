@@ -14,7 +14,7 @@ If the program fails to receive the IP address from the Driver Station, it will 
 
 If you are running a simulation and don't have the Driver Station opened, then this is how you will connect to the robot, otherwise, use the 2 methods above.
 
-First, click the settings icon at the top of the screen. Make sure the `Use Team # for IP` is unchecked, once it is, you can manually enter the robot's IP address in the `IP Address` text box. Once you hit enter and 'Close' the program will attempt to connect to the IP you enter in the text box.
+First, click the settings icon at the top of the screen. Make sure the `Use Team # for IP` is unchecked, once it is, you can manually enter the robot's IP address in the `IP Address` text box. Once you hit enter and `Close`, the program will attempt to connect to the IP you entered in the text box.
 
 # Connection Status
 
