@@ -107,7 +107,7 @@ _NOTE: Widgets that doesn't have any special properties will not have a properti
 - `robot_width` - The width of the robot in meters (defaults to 0.82)
     - Decimal number
 - `robot_height` - The length of the robot in meters (defaults to 1.00)
-    - Decimal nuber
+    - Decimal number
 
 ## FMSInfo
 
