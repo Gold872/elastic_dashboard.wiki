@@ -15,3 +15,21 @@ When you find the data for the widget you would like to add, simply click on it,
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/edb61ed1-e464-4276-badc-4af8cbad5bb2)
 
 A widget will be dragged only if there is a valid type for that widget. For example, if you try to drag a boolean value from the dialog, a boolean box will be dragged by your mouse cursor. If you drag a table such as `/Shuffleboard`, which does not have a data type property to it, nothing will appear under your mouse cursor.
+
+When you let go of your mouse, the widget will be added to the grid.
+
+## Customizing Widgets
+
+When you right click on a widget container (the card that holds the widget), a context menu will appear with several options: `Edit Properties`, or `Remove`.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/24cc74de-ff68-41fd-9edb-d9dfc1caef63)
+
+Clicking `Remove` will remove the widget from the grid, and clicking `Edit Properties` will open a menu with several customization options.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/aa5bd0bd-92d6-46e6-9d62-8eb9b88893c7)
+
+Every widget will have `Container Settings` and `Network Tables Settings`. The container settings allow you to change the title and widget type. Depending on what type of data you are displaying, you are able to change the widget type. You must be connected to your robot for any additional options to appear.
+
+Under `Container Settings`, there will be settings unique for the widget type, titled `<Widget Type> Settings`. Not every widget will have unique properties to it, if your widget does not have any unique edit properties, there will not be anything listed.
+
+Under `Network Tables Settings`, there will be several advanced settings allowing you to change the topic that the widget will be receiving data from, along with its update period. It is recommended to not change any of these unless you are familiar with the basics of Network Tables. For more info on Network Tables, see [What is NetworkTables - FIRST Robotics Competition Documentation](https://docs.wpilib.org/en/stable/docs/software/networktables/networktables-intro.html).
