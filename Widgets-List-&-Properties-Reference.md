@@ -4,6 +4,8 @@ Every widget has properties, with settings such as where to receive information,
 
 # Widgets List
 
+_NOTE: Widgets that doesn't have any special properties will not have a properties section under it_
+
 ## Text Display
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/50be6ee9-519c-4ae8-84d0-12576206f579)
@@ -40,6 +42,10 @@ Every widget has properties, with settings such as where to receive information,
 - The value starts with 0x, and then the ARGB code
 - To obtain the ARGB code, use this [Color Converter](https://www.myfixguide.com/color-converter/)
 
+## Match Time
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/adda8ea4-1edb-4a0b-bc0d-f7c4ad247b75)
+
 ## Boolean Box
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/761f7dc1-506b-4aed-8447-ac602ca6098b)
@@ -53,3 +59,68 @@ Every widget has properties, with settings such as where to receive information,
 #### 32 Bit int information
 - The value starts with 0x, and then the ARGB code
 - To obtain the ARGB code, use this [Color Converter](https://www.myfixguide.com/color-converter/)
+
+## Toggle Button
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/92d75a26-4c2d-4556-8747-b7d27956e07b)
+
+## Toggle Switch
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/566d3ea9-24fd-473d-9689-3cc4a3940a1a)
+
+## Camera Stream
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/1694b27c-8e30-467c-8b67-6b3c80d1d18c)
+
+## ComboBox Chooser
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/c16ce37c-80aa-41d7-b7ea-36be0892d144)
+
+## Split Button Chooser
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/e2dcc874-b873-4d1a-9252-d53f8144cabf)
+
+## Command Scheduler
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/dfe1cf76-2c28-47b4-9194-3816e1e52a79)
+
+## Command
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/21bd1cc3-f3b7-48c5-a2a7-5913f0636abd)
+
+## Subsystem
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0919a1f8-5a3c-4874-88c8-af4b86483837)
+
+## Field
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/06c7175f-3753-4706-a00e-129bd9024141)
+
+### Properties
+- `field_game` - The game's field to show (defaults to "Charged Up")
+    - Must be one of the following (case sensitive)
+        - Charged Up
+        - Rapid React
+        - Infinite Recharge
+        - Destination: Deep Space
+        - Power Up
+- `robot_width` - The width of the robot in meters (defaults to 0.82)
+    - Decimal number
+- `robot_height` - The length of the robot in meters (defaults to 1.00)
+    - Decimal nuber
+
+## FMSInfo
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/21a2550c-59f2-4d6f-986d-293aff4452a5)
+
+## Gyro
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/d51547f5-b49a-4b45-96d7-29843d2536ba)
+
+## PIDController
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ee39fb17-8114-41c8-a09e-3b9fc00e5b67)
+
+## PowerDistribution
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/bdf6f50f-eeca-4b4c-8f0e-7d88ac489c69)
