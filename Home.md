@@ -8,5 +8,5 @@ Elastic is a simple and modern dashboard for FRC teams. The UI meant to be easy 
 - [Adding and Customizing Widgets](https://github.com/Gold872/elastic-dashboard/wiki/Adding-and-Customizing-Widgets)
 
 ## Features & References
-- Widgets List & Properties Reference
+- [Widgets List & Properties Reference](https://github.com/Gold872/elastic-dashboard/wiki/Widgets-List-&-Properties-Reference)
 - Shuffleboard API Integration
