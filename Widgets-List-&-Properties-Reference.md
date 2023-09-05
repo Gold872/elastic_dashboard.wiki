@@ -117,6 +117,10 @@ _NOTE: Widgets that doesn't have any special properties will not have a properti
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/d51547f5-b49a-4b45-96d7-29843d2536ba)
 
+### Properties
+- `counter_clockwise_positive` - Weather or not the value of the Gyro is CCW+ (Defaults to false)
+     - `true` or `false`
+
 ## PIDController
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ee39fb17-8114-41c8-a09e-3b9fc00e5b67)
