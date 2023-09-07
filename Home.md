@@ -1,4 +1,4 @@
-Elastic is a simple and modern dashboard for FRC teams. The UI meant to be easy to glance at in a high pressure environment during competition.
+Elastic is a simple and modern dashboard for FRC teams. The UI is designed to be easy to look at in a high pressure environment during competition.
 
 ![Example Layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/example_layout.png)
 
