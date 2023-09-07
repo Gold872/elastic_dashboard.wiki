@@ -1,12 +1,14 @@
 When the app is first opened, there will be no widgets on the screen, just 2 empty tabs
 
-<img src="https://github.com/Gold872/elastic-dashboard/assets/91761103/550d9e1e-93c9-4e76-88fd-1b63793c980a" width=80%>
+![On Startup](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/app_navigation/empty_tabs.png)
 
 ## Tab Bar
 
 You click on the name of each tab to switch to that tab, or you can use the shortcut `Ctrl + <Tab Number>`. New tabs can be created using the **+** button on the tab bar, and be closed by clicking the **x** button on the tab.
 
 To rename a tab, simply right click on the tab, click rename, and enter the new name of the tab.
+
+![Renaming a Tab](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/app_navigation/renaming_tab.png)
 
 ## Saving, Exporting, and Importing
 
