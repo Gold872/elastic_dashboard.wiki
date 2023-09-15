@@ -22,6 +22,38 @@ _NOTE: Widgets that doesn't have any special properties will not have a properti
 - `divisions` - The number of divisions between the minimum and maximum (defaults to 5)
     - Positive whole number
 
+## Number Bar
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/9d056888-3a44-412f-bbe9-e853cc9c7f3e)
+
+### Properties
+- `min_value` - The minimum value of the number bar (Defaults to -1.0)
+    - Decimal number
+- `max_value` - The maximum value of the number bar (defaults to 1.0)
+    - Decimal number
+- `divisions` - The number of divisions between the minimum and maximum (defaults to 5)
+    - Positive whole number
+- `inverted` - Weather or not the bar should be inverted (defaults to false)
+    - `true` or `false`
+- `orientation` - The bar's orientation (defaults to horizontal)
+    - `horizontal` or `vertical` (String)
+
+## Voltage View
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/4be08887-16bc-44c5-a54d-3550c9173acf)
+
+### Properties
+- `min_value` - The minimum value of the number bar (Defaults to 4.0)
+    - Decimal number
+- `max_value` - The maximum value of the number bar (defaults to 13.0)
+    - Decimal number
+- `divisions` - The number of divisions between the minimum and maximum (defaults to 5)
+    - Positive whole number
+- `inverted` - Weather or not the bar should be inverted (defaults to false)
+    - `true` or `false`
+- `orientation` - The bar's orientation (defaults to horizontal)
+    - `horizontal` or `vertical` (String)
+
 ## Graph
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/32cceab7-2553-44df-9485-82ebca738a46)
@@ -120,6 +152,10 @@ _NOTE: Widgets that doesn't have any special properties will not have a properti
 ### Properties
 - `counter_clockwise_positive` - Weather or not the value of the Gyro is CCW+ (Defaults to false)
      - `true` or `false`
+
+## RobotPreferences
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/22fc67eb-ecb9-4798-927e-55832224287d)
 
 ## PIDController
 
