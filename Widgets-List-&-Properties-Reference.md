@@ -100,6 +100,18 @@ _NOTE: Widgets that doesn't have any special properties will not have a properti
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/566d3ea9-24fd-473d-9689-3cc4a3940a1a)
 
+## Single Color View
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/6937fa87-c75a-46b4-b9cb-250460e8a6a3)
+
+This widget will show as an option on any widget displaying data that is a String. In order for this to display a color, the string must be formatted as "#RRGGBB". It is recommended to use the `toHexString()` method in WPILib's Color class ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/util/Color.html#toHexString()), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_color.html#a37cd7691c1112518974d178f211f7397)) in order to obtain this hex code.
+
+## Multi Color View
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0cf9ca38-43ac-4a2b-a30a-41ee5e4eb644)
+
+This widget will show as an option on any widget displaying data that is a String array. In order for this to display a color, the elements in the array must be formatted as "#RRGGBB". It is recommended to use the `toHexString()` method in WPILib's Color class ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/util/Color.html#toHexString()), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_color.html#a37cd7691c1112518974d178f211f7397)) in order to obtain these hex codes.
+
 ## Camera Stream
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/1694b27c-8e30-467c-8b67-6b3c80d1d18c)
@@ -123,6 +135,10 @@ _NOTE: Widgets that doesn't have any special properties will not have a properti
 ## Subsystem
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0919a1f8-5a3c-4874-88c8-af4b86483837)
+
+# DifferentialDrive
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0ddcb95a-8756-4cba-a4cb-3781e8d76233)
 
 ## Field
 
