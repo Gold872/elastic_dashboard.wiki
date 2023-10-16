@@ -4,7 +4,7 @@ Every widget has properties, with settings such as where to receive information,
 
 # Widgets List
 
-_NOTE: Widgets that doesn't have any special properties will not have a properties section under it_
+_NOTE: Widgets that don't have any special properties will not have a properties section under it_
 
 ## Text Display
 
