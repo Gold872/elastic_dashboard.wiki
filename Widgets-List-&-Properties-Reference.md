@@ -156,6 +156,10 @@ This widget will show as an option on any widget displaying data that is a Strin
     - Decimal number
 - `robot_height` - The length of the robot in meters (defaults to 1.00)
     - Decimal number
+- `show_other_objects` - Weather or not to show other field objects that are not trajectories (defaults to true)
+    - `true` or `false`
+- `show_trajectories` - Weather or not to show trajectories (defaults to true)
+    - `true` or `false`
 
 ## FMSInfo
 
