@@ -2,7 +2,7 @@ Widgets are the cards on the grid that display information about the robot.
 
 ## Adding Widgets
 
-At the bottom right corner of the screen, there is a button that says "Add Widget" with a big **+**. Clicking it will open the widget dialog, which will look like this. You must be connected to your robot in order for tiles to appear.
+On the menu bar at the top of the screen, there is a button that says "Add Widget" with a **+**. Clicking it will open the widget dialog, which will look like this. You must be connected to your robot in order for tiles to appear.
 
 ![Widget Dialog](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/dialog_collapsed.png)
 
