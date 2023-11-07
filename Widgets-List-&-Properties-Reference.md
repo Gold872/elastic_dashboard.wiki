@@ -12,7 +12,7 @@ _NOTE: Widgets that don't have any special properties will not have a properties
 
 ## Number Slider
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ef3439e7-f0a4-45b8-b560-28aebcd69cdf)
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/761c477c-1b22-47d2-b08b-6d11cad868b1)
 
 ### Properties
 - `min_value` - The minimum value of the number slider (Defaults to -1.0)
