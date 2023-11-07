@@ -18,6 +18,10 @@ A widget will be dragged only if there is a valid type for that widget. For exam
 
 When you let go of your mouse, the widget will be added to the grid.
 
+After you place a widget on the grid, you can resize it by dragging the edges of the widget's box.
+
+![Resizing a Widget](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/dialog_resizing.png)
+
 ## Customizing Widgets
 
 When you right click on a widget container (the card that holds the widget), a context menu will appear with several options: `Edit Properties`, or `Remove`.
@@ -33,3 +37,9 @@ Every widget will have `Container Settings` and `Network Tables Settings`. The c
 Under `Container Settings`, there will be settings unique for the widget type, titled `<Widget Type> Settings`. Not every widget will have unique properties to it, if your widget does not have any unique edit properties, there will not be anything listed.
 
 Under `Network Tables Settings`, there will be several advanced settings allowing you to change the topic that the widget will be receiving data from, along with its update period. It is recommended to not change any of these unless you are familiar with the basics of Network Tables. For more info on Network Tables, see [What is NetworkTables - FIRST Robotics Competition Documentation](https://docs.wpilib.org/en/stable/docs/software/networktables/networktables-intro.html).
+
+## Adding a Voltage Widget (Example)
+
+This gif is an example of how to add a widget. This adds a widget that displays the voltage, and changes a few of its settings.
+
+![Adding Voltage Example](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/adding_voltage.gif)
