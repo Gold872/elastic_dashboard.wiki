@@ -101,6 +101,7 @@ _NOTE: Widgets that don't have any special properties will not have a properties
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/566d3ea9-24fd-473d-9689-3cc4a3940a1a)
 
 ## Single Color View
+_This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/6937fa87-c75a-46b4-b9cb-250460e8a6a3)
 
@@ -141,6 +142,8 @@ This widget will show as an option on any widget displaying data that is a Strin
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0ddcb95a-8756-4cba-a4cb-3781e8d76233)
 
 # SwerveDrive
+
+_This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ccad02b1-665f-4531-aaa7-bc30d5d5a2f5)
 
