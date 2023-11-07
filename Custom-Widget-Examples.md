@@ -7,7 +7,7 @@ SmartDashboard.putString("Example Color", exampleColor.toHexString());
 
 ## SwerveDrive
 
-_Note: Velocity must be in meters per second, and angles must be in degrees_
+_Note: Velocity must be in meters per second, and angles must be in degrees and CCW+_
 
 ```java
 SmartDashboard.putData("Swerve Drive", new Sendable() {
@@ -31,3 +31,7 @@ SmartDashboard.putData("Swerve Drive", new Sendable() {
   }
 });
 ```
+
+## Alerts
+
+This displays data from the NetworkAlerts by [Team 6328](https://github.com/Mechanical-Advantage). For examples and implementation, see [Mechanical Advantage 2023 Robot Code](https://github.com/Mechanical-Advantage/RobotCode2023/blob/main/src/main/java/org/littletonrobotics/frc2023/util/Alert.java)
