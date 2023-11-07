@@ -57,3 +57,9 @@ To move a widget to a different spot in the layout, click and drag the handle on
 To change the properties of a widget that is in your layout, click the arrow on the left side of the tile for the widget. Doing so will reveal the editable properties of that specific widget.
 
 ![Widget Edit Properties](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/widget_edit_properties.png)
+
+## Adding Gyro (Example)
+
+This gif is an example of how to add a layout. This adds a list layout and puts info about the gyro sensor in it, along with demonstrating how to change the settings.
+
+![Adding Gyro Example](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/adding_gyro.gif)
