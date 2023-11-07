@@ -6,26 +6,30 @@ To add a layout, first click the "Add Widget" button on the top of the screen.
 
 Then, click the tab that says "Layouts"
 
-![Layout Tab]()
+![Layout Tab](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/widget_dialog.png)
 
 To drag a layout onto the screen, click the tile for the layout you want to add, and drag it onto the screen.
 
-![Dragging list layout onto the grid]()
+![Dragging list layout onto the grid](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/dragging_layout_onto_grid.png)
 
 Just like with regular widgets, a layout can be resized by clicking and dragging the edges of the box.
 
-![Resizing list layout]()
+![Resizing list layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/resizing_layout.png)
 
 ## Adding Widgets to Layouts
 
 To add a widget to a layout, simply drag an existing widget over the layout, and when your mouse cursor is hovering over the layout, it will be highlighted yellow. Letting go of your mouse cursor will place the widget into the layout.
 
-![Dragging widget into layout]()
+![Dragging widget into layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/dragging_existing_widget_into_layout.png)
 
-![Widget in layout]()
+![Widget in layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/widget_in_layout.png)
 
 Alternatively, you can drag a widget from the "Add Widget" dialog straight into the layout
 
-![Dragging new widget into layout]()
+![Dragging new widget into layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/dragging_new_widget_into_layout.png)
 
 ## Removing Widgets from Layout
+
+If you want to remove a widget from a layout and add it back to the grid, simply click and drag the widget out of the layout and back to where you want it on the grid.
+
+![Dragging widget out of layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/dragging_widget_out_of_layout.png)
