@@ -2,9 +2,7 @@ Widgets can be added into layouts that display multiple widgets compacted into o
 
 ## Adding a Layout
 
-To add a layout, first click the "Add Widget" button on the top of the screen.
-
-Then, click the tab that says "Layouts"
+To add a layout, first click the "Add Widget" button on the top of the screen. Then, click the tab that says "Layouts".
 
 ![Layout Tab](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/widget_dialog.png)
 
@@ -24,12 +22,24 @@ To add a widget to a layout, simply drag an existing widget over the layout, and
 
 ![Widget in layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/widget_in_layout.png)
 
-Alternatively, you can drag a widget from the "Add Widget" dialog straight into the layout
+Alternatively, you can drag a widget from the "Add Widget" dialog straight into the layout.
 
 ![Dragging new widget into layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/dragging_new_widget_into_layout.png)
 
-## Removing Widgets from Layout
+## Moving Widgets Back onto Grid
 
 If you want to remove a widget from a layout and add it back to the grid, simply click and drag the widget out of the layout and back to where you want it on the grid.
 
 ![Dragging widget out of layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/dragging_widget_out_of_layout.png)
+
+## Deleting Widgets From Layout
+
+If you have a widget in a layout that you want to remove entirely, right click on the layout, then click "Edit Properties".
+
+![Edit Properties Button](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/edit_properties.png)
+
+When you click edit properties, a menu will show up with settings to edit and reorder each element in the layout.
+
+![Edit Properties Menu](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/delete_button.png)
+
+Clicking the trash can button will remove the widget entirely.
