@@ -195,3 +195,9 @@ _This is a custom widget, for code examples on how to display this, see [Custom 
 ## PowerDistribution
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/bdf6f50f-eeca-4b4c-8f0e-7d88ac489c69)
+
+## Alerts
+
+_This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0cc63cdd-f7e0-4c52-8785-24db45d86b48)
