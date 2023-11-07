@@ -140,6 +140,14 @@ This widget will show as an option on any widget displaying data that is a Strin
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0ddcb95a-8756-4cba-a4cb-3781e8d76233)
 
+# SwerveDrive
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ccad02b1-665f-4531-aaa7-bc30d5d5a2f5)
+
+### Properties
+- `show_robot_rotation` - weather or not to rotate the robot in the widget (defaults to true)
+    - `true` or `false`
+
 ## Field
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/06c7175f-3753-4706-a00e-129bd9024141)
