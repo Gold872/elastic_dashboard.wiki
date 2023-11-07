@@ -25,7 +25,7 @@ SmartDashboard.putData("Swerve Drive", new Sendable() {
     builder.addDoubleProperty("Back Left Velocity", () -> backLeftModule.getVelocity(), null);
 
     builder.addDoubleProperty("Back Right Angle", () -> backRightModule.getAngle().getDegrees(), null);
-    builder.addDoubleProperty("Back Right Velocity", () -> frontRightModule.getVelocity(), null);
+    builder.addDoubleProperty("Back Right Velocity", () -> backRightModule.getVelocity(), null);
 
     builder.addDoubleProperty("Robot Angle", () -> getRotation().getDegrees(), null);
   }
