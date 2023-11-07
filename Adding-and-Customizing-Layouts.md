@@ -40,6 +40,20 @@ If you have a widget in a layout that you want to remove entirely, right click o
 
 When you click edit properties, a menu will show up with settings to edit and reorder each element in the layout.
 
-![Edit Properties Menu](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/delete_button.png)
+![Edit Properties Menu](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/edit_properties_menu.png)
 
-Clicking the trash can button will remove the widget entirely.
+Clicking the trash can button next to the widget will remove that widget from the layout.
+
+## Editing the Order and Properties of Widgets in a Layout
+
+To change the order or properties of a widget in your layout, right click the layout, then click "Edit Properties", which will bring up a menu that looks like this.
+
+![Edit Properties Menu](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/edit_properties_menu.png)
+
+To move a widget to a different spot in the layout, click and drag the handle on the right.
+
+![Changing Order](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/changing_order.png)
+
+To change the properties of a widget that is in your layout, click the arrow on the left side of the tile for the widget. Doing so will reveal the editable properties of that specific widget.
+
+![Widget Edit Properties](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_layouts/widget_edit_properties.png)
