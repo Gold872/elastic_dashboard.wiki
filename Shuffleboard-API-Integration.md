@@ -12,7 +12,7 @@ Setting the size, position, and type of widget works the exact same way as it do
 
 ## Layouts
 
-Layouts are not currently supported, however it is in the works on being implemented.
+At the moment, only List Layouts are supported, Grid layouts are a much lower priority.
 
 ## Properties
 
@@ -20,4 +20,4 @@ Properties are supported, however some parameter names may differ from widget to
 
 ## Recording
 
-Recording is not supported, and there are currently no plans to add recordings.
+Recording is not supported, and recordings will not be added. For logging data and viewing it after a match, we recommend using the [WPILib DataLogManager](https://docs.wpilib.org/en/stable/docs/software/telemetry/datalog.html) to save logs to your roboRIO, and use a software such as [AdvantageScope](https://github.com/Mechanical-Advantage/AdvantageScope) to visualize them. Recording logs directly from the roboRIO is much more reliable, will allow you to see data update much more frequently, and will not be affected by disconnections.
