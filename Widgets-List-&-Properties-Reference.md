@@ -120,14 +120,20 @@ The simplest of all the widgets. Displays a color when the value is true, and a 
 
 ## Toggle Button
 
+Displays a boolean value in the form of a button. This button can be pressed to switch the boolean value from true to false and vice versa.
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/92d75a26-4c2d-4556-8747-b7d27956e07b)
 
 ## Toggle Switch
+
+Displays a boolean value in the form of a switch. This switch can be toggled in order to invert the value.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/566d3ea9-24fd-473d-9689-3cc4a3940a1a)
 
 ## Single Color View
 _This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
+
+This displays any color in a box. This can be very useful for seeing what a color sensor is detecting, or a color seen by a vision tracking camera.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/6937fa87-c75a-46b4-b9cb-250460e8a6a3)
 
@@ -140,6 +146,8 @@ This widget will show as an option on any widget displaying data that is a Strin
 This widget will show as an option on any widget displaying data that is a String array. In order for this to display a color, the elements in the array must be formatted as "#RRGGBB". It is recommended to use the `toHexString()` method in WPILib's Color class ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/util/Color.html#toHexString()), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_color.html#a37cd7691c1112518974d178f211f7397)) in order to obtain these hex codes.
 
 ## Camera Stream
+
+Shows a live camera view from Camera Server. It is recommended to use a very low stream resolution as high resolution video can heavily affect performance.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/1694b27c-8e30-467c-8b67-6b3c80d1d18c)
 
