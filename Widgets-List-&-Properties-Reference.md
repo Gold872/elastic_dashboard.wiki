@@ -141,6 +141,8 @@ This widget will show as an option on any widget displaying data that is a Strin
 
 ## Multi Color View
 
+Displays a gradient of multiple colors. Will display on a topic with the `string[]` type if every string is a color hex code.
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0cf9ca38-43ac-4a2b-a30a-41ee5e4eb644)
 
 This widget will show as an option on any widget displaying data that is a String array. In order for this to display a color, the elements in the array must be formatted as "#RRGGBB". It is recommended to use the `toHexString()` method in WPILib's Color class ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/util/Color.html#toHexString()), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_color.html#a37cd7691c1112518974d178f211f7397)) in order to obtain these hex codes.
@@ -153,21 +155,31 @@ Shows a live camera view from Camera Server. It is recommended to use a very low
 
 ## ComboBox Chooser
 
+Built from WPILib's Sendable Chooser ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/smartdashboard/SendableChooser.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_sendable_chooser.html)), provides a dropdown list of all of the options, and the ability to search for an option. If the name of it is too long, hovering over the widget will reveal a tooltip showing the full name of the selected option.
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/c16ce37c-80aa-41d7-b7ea-36be0892d144)
 
 ## Split Button Chooser
+
+Also built from WPILib's Sendable Chooser ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/smartdashboard/SendableChooser.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_sendable_chooser.html)), provides a list of all of the options as a row of buttons which can be scrolled left and right.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/e2dcc874-b873-4d1a-9252-d53f8144cabf)
 
 ## Command Scheduler
 
+Displays a list of all of the commands scheduled, along with their IDs and a button to unschedule them. This is created using WPILib's CommandScheduler ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj2/command/CommandScheduler.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc2_1_1_command_scheduler.html))
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/dfe1cf76-2c28-47b4-9194-3816e1e52a79)
 
 ## Command
 
+Displays a button to run a command.
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/21bd1cc3-f3b7-48c5-a2a7-5913f0636abd)
 
 ## Subsystem
+
+Displays information about a robot subsystem.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0919a1f8-5a3c-4874-88c8-af4b86483837)
 
