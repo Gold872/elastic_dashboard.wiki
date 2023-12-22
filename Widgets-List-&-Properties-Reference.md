@@ -2,9 +2,8 @@
 
 Every widget has properties, with settings such as where to receive information, update frequency, and customization options. By default, every topic has 2 properties, `topic` (String), and `period` (double).
 
-# Widgets List
-
-_NOTE: Widgets that don't have any special properties will not have a properties section under it_
+# Single-Topic Widgets
+These are widgets that only display data from one topic. They subscribe to the topic and display the raw data sent in the desired format.
 
 ## Text Display
 
@@ -147,6 +146,9 @@ Displays a gradient of multiple colors. Will display on a topic with the `string
 
 This widget will show as an option on any widget displaying data that is a String array. In order for this to display a color, the elements in the array must be formatted as "#RRGGBB". It is recommended to use the `toHexString()` method in WPILib's Color class ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/util/Color.html#toHexString()), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_color.html#a37cd7691c1112518974d178f211f7397)) in order to obtain these hex codes.
 
+# Multi-Topic Widgets
+These widgets display data from multiple topics. Most of these are built from Sendables in robot code, which is the recommended way of having these be added to Network Tables.
+
 ## Camera Stream
 
 Shows a live camera view from Camera Server. It is recommended to use a very low stream resolution as high resolution video can heavily affect performance.
@@ -185,11 +187,15 @@ Displays information about a robot subsystem.
 
 # DifferentialDrive
 
+Built from the WPILib DifferentialDrive ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/drive/DifferentialDrive.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_differential_drive.html)), it displays the wheel speeds of a differential drivetrain along with a curved arrow showing its direction. The sliders on the left and right can be dragged to set the speeds of each wheel (only works when Live Window is enabled).
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0ddcb95a-8756-4cba-a4cb-3781e8d76233)
 
 # SwerveDrive
 
 _This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
+
+Displays the wheel rotation and velocity of a swerve drivetrain, along with the robot's rotation.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ccad02b1-665f-4531-aaa7-bc30d5d5a2f5)
 
@@ -198,6 +204,8 @@ _This is a custom widget, for code examples on how to display this, see [Custom 
     - `true` or `false`
 
 ## Field
+
+Built from the WPILib Field2d ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/smartdashboard/Field2d.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_field2d.html)), displays a field with the robot's position and any other objects to scale. If a field object contains more than 8 elements, it will be displayed as a trajectory, which draws a line representing a path.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/06c7175f-3753-4706-a00e-129bd9024141)
 
@@ -219,6 +227,8 @@ _This is a custom widget, for code examples on how to display this, see [Custom 
     - `true` or `false`
 
 ## FMSInfo
+
+Automatically published to Network Tables by WPILib, displays information about the match, whether or not the robot is enabled, and other info such as FMS connection status and which alliance you are on.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/21a2550c-59f2-4d6f-986d-293aff4452a5)
 
