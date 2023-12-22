@@ -1,4 +1,4 @@
-Elastic is a simple and modern dashboard for FRC. It was built with the goal of being a plug and play dashboard with an easy setup and elegant UI that is easy to look at in a high pressure environment.
+Elastic is a simple and modern dashboard for FRC. It was built with the goal of being a drag & drop dashboard with an easy setup and elegant UI designed for a high pressure competition environment.
 
 ![Example Layout](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/example_layout.png)
 
