@@ -278,6 +278,18 @@ Built from the WPILib PowerDistribution ([Java](https://github.wpilib.org/allwpi
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/cb6760c3-ae4f-4851-b1ee-ff6f19b6111a)
 
+## Relay
+
+Built from the WPILib Relay ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Relay.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_relay.html)), displays the current state of the relay, and allows it to be changed by selecting the different options from the list.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/53f6440a-875f-462d-94e2-16f7d92d6040)
+
+## Ultrasonic
+
+Built from the WPILib Ultrasonic ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Ultrasonic.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_ultrasonic.html)), displays the distance reading from an Ultrasonic widget in inches.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/b87a84d3-cc90-4579-adb6-21ce0dd7ba4b)
+
 ## Alerts
 
 _This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
