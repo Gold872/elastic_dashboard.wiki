@@ -234,6 +234,8 @@ Automatically published to Network Tables by WPILib, displays information about 
 
 ## Gyro
 
+Displays the robot's rotation in the form of a compass-like circular dial.
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/d51547f5-b49a-4b45-96d7-29843d2536ba)
 
 ### Properties
@@ -242,18 +244,26 @@ Automatically published to Network Tables by WPILib, displays information about 
 
 ## RobotPreferences
 
+Displays anything under the `/Preferences` table when using the Preferences API. Anything submitted in the text boxes will be saved persistent in the Preferences table.
+
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/22fc67eb-ecb9-4798-927e-55832224287d)
 
 ## PIDController
+
+Built from the WPILib PIDController ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/controller/PIDController.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc2_1_1_p_i_d_controller.html)), allows editing of the gains and setpoint of a PID controller.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ee39fb17-8114-41c8-a09e-3b9fc00e5b67)
 
 ## PowerDistribution
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/bdf6f50f-eeca-4b4c-8f0e-7d88ac489c69)
+Built from the WPILib PowerDistribution ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/PowerDistribution.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_power_distribution.html)), displays the voltage, total current, and current drawn by all channels in a Power Distribution Panel/Hub.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/cb6760c3-ae4f-4851-b1ee-ff6f19b6111a)
 
 ## Alerts
 
 _This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
+
+Displays data from Team 6328's Network Alerts.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/0cc63cdd-f7e0-4c52-8785-24db45d86b48)
