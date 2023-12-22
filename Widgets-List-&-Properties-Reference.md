@@ -8,11 +8,23 @@ _NOTE: Widgets that don't have any special properties will not have a properties
 
 ## Text Display
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/50be6ee9-519c-4ae8-84d0-12576206f579)
+Displays data in a text field. This text can be edited to update the data on Network Tables, it supports displaying and editing the following data types:
+* `boolean`
+* `float`
+* `double`
+* `int`
+* `float[]`
+* `double[]`
+* `int[]`
+* `boolean[]`
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/fc7023f6-68e4-4d5e-8d07-1fc54594fe30)
 
 ## Number Slider
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/761c477c-1b22-47d2-b08b-6d11cad868b1)
+Displays a number in the form of a slider. The slider can be dragged to edit the value on Network Tables. It can be customized with different ranges and intervals. This supports the `double` data type.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ac65bbd5-ca1e-4d76-98cb-4663c37ec9ef)
 
 ### Properties
 - `min_value` - The minimum value of the number slider (Defaults to -1.0)
@@ -24,7 +36,9 @@ _NOTE: Widgets that don't have any special properties will not have a properties
 
 ## Number Bar
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/9d056888-3a44-412f-bbe9-e853cc9c7f3e)
+Similar to the Number Slider, but does not support editing values.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/36e9922d-2fcf-4b46-805c-35a440318bfb)
 
 ### Properties
 - `min_value` - The minimum value of the number bar (Defaults to -1.0)
@@ -40,7 +54,9 @@ _NOTE: Widgets that don't have any special properties will not have a properties
 
 ## Voltage View
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/4be08887-16bc-44c5-a54d-3550c9173acf)
+Displays a yellow number bar with the V units next to it, which is particularly useful for viewing the robot's voltage.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/9a18d722-cd6f-4384-9912-7599cd9dd9cd)
 
 ### Properties
 - `min_value` - The minimum value of the number bar (Defaults to 4.0)
@@ -55,6 +71,8 @@ _NOTE: Widgets that don't have any special properties will not have a properties
     - `horizontal` or `vertical` (String)
 
 ## Graph
+
+Displays a Graph of how data has been changing over time. This can display a line in different colors and over different time intervals.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/32cceab7-2553-44df-9485-82ebca738a46)
 
@@ -76,9 +94,17 @@ _NOTE: Widgets that don't have any special properties will not have a properties
 
 ## Match Time
 
-![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/adda8ea4-1edb-4a0b-bc0d-f7c4ad247b75)
+Displays a very large number that is color coded to how much time is left in a match. Any time above 1 minute will be in blue, below 1 minute will be green, below 30 seconds will be yellow, and 15 and below will be red. This can display time in raw seconds or MM:SS format
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/98403046-5319-4195-a5c5-4eb914999af2)
+
+### Properties
+- `time_display_mode` - how the time should be displayed (defaults to "Minutes and Seconds")
+    - `Minutes and Seconds` or `Seconds Only`
 
 ## Boolean Box
+
+The simplest of all the widgets. Displays a color when the value is true, and a different color when the value is false. These colors default to red and green, but can be changed as you wish.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/761f7dc1-506b-4aed-8447-ac602ca6098b)
 
