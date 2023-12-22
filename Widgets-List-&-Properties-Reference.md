@@ -149,6 +149,18 @@ This widget will show as an option on any widget displaying data that is a Strin
 # Multi-Topic Widgets
 These widgets display data from multiple topics. Most of these are built from Sendables in robot code, which is the recommended way of having these be added to Network Tables.
 
+## 3-Axis Accelerometer
+
+Built from the WPILib BuiltInAccelerometer ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/BuiltInAccelerometer.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_built_in_accelerometer.html)), displays the X, Y, and Z acceleration of an accelerometer.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/d9fceaa2-3034-4b95-b49b-4dcc73c9cbae)
+
+## Accelerometer
+
+Displays data from any 1-axis accelerometer.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/d62611ed-c37e-4af3-aeff-4526ceb9b477)
+
 ## Camera Stream
 
 Shows a live camera view from Camera Server. It is recommended to use a very low stream resolution as high resolution video can heavily affect performance.
@@ -202,6 +214,12 @@ Displays the wheel rotation and velocity of a swerve drivetrain, along with the 
 ### Properties
 - `show_robot_rotation` - weather or not to rotate the robot in the widget (defaults to true)
     - `true` or `false`
+
+## Encoder
+
+Built from the WPILib Encoder ([Java](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Encoder.html), [C++](https://github.wpilib.org/allwpilib/docs/release/cpp/classfrc_1_1_encoder.html)), displays the position and speed of an encoder.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/25b874d5-04cc-4383-83e6-681081fc0992)
 
 ## Field
 
