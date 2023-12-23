@@ -4,6 +4,6 @@
 ## Customizing your Dashboard
 * [Managing Widgets](https://github.com/Gold872/elastic-dashboard/wiki/Adding-and-Customizing-Widgets)
 * [Managing Layouts](https://github.com/Gold872/elastic-dashboard/wiki/Adding-and-Customizing-Layouts)
-## Additional Features and References
+## Additional Features & References
 * [A Widgets and Properties](https://github.com/Gold872/elastic-dashboard/wiki/Widgets-List-&-Properties-Reference)
 * [Shuffleboard API Integration](https://github.com/Gold872/elastic-dashboard/wiki/Shuffleboard-API-Integration)
