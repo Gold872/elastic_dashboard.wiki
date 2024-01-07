@@ -46,7 +46,7 @@ Similar to the Number Slider, but does not support editing values.
     - Decimal number
 - `divisions` - The number of divisions between the minimum and maximum (defaults to 5)
     - Positive whole number
-- `inverted` - Weather or not the bar should be inverted (defaults to false)
+- `inverted` - Whether or not the bar should be inverted (defaults to false)
     - `true` or `false`
 - `orientation` - The bar's orientation (defaults to horizontal)
     - `horizontal` or `vertical` (String)
@@ -64,7 +64,7 @@ Displays a yellow number bar with the V units next to it, which is particularly 
     - Decimal number
 - `divisions` - The number of divisions between the minimum and maximum (defaults to 5)
     - Positive whole number
-- `inverted` - Weather or not the bar should be inverted (defaults to false)
+- `inverted` - Whether or not the bar should be inverted (defaults to false)
     - `true` or `false`
 - `orientation` - The bar's orientation (defaults to horizontal)
     - `horizontal` or `vertical` (String)
@@ -100,6 +100,10 @@ Displays a very large number that is color coded to how much time is left in a m
 ### Properties
 - `time_display_mode` - how the time should be displayed (defaults to "Minutes and Seconds")
     - `Minutes and Seconds` or `Seconds Only`
+- `red_start_time` - the time in seconds when the text will display in the color red (defaults to 15)
+    - Whole number
+- `yellow_start_time` - the time in seconds when the text will display in the color yellow (defaults to 30)
+    - Whole number
 
 ## Boolean Box
 
@@ -212,7 +216,7 @@ Displays the wheel rotation and velocity of a swerve drivetrain, along with the 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ccad02b1-665f-4531-aaa7-bc30d5d5a2f5)
 
 ### Properties
-- `show_robot_rotation` - weather or not to rotate the robot in the widget (defaults to true)
+- `show_robot_rotation` - whether or not to rotate the robot in the widget (defaults to true)
     - `true` or `false`
 
 ## Encoder
@@ -228,20 +232,21 @@ Built from the WPILib Field2d ([Java](https://github.wpilib.org/allwpilib/docs/r
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/06c7175f-3753-4706-a00e-129bd9024141)
 
 ### Properties
-- `field_game` - The game's field to show (defaults to "Charged Up")
+- `field_game` - The game's field to show (defaults to "Crescendo")
     - Must be one of the following (case sensitive)
+        - Crescendo
         - Charged Up
         - Rapid React
         - Infinite Recharge
         - Destination: Deep Space
         - Power Up
-- `robot_width` - The width of the robot in meters (defaults to 0.82)
+- `robot_width` - The width of the robot in meters (defaults to 0.85)
     - Decimal number
-- `robot_height` - The length of the robot in meters (defaults to 1.00)
+- `robot_height` - The length of the robot in meters (defaults to 0.85)
     - Decimal number
-- `show_other_objects` - Weather or not to show other field objects that are not trajectories (defaults to true)
+- `show_other_objects` - Whether or not to show other field objects that are not trajectories (defaults to true)
     - `true` or `false`
-- `show_trajectories` - Weather or not to show trajectories (defaults to true)
+- `show_trajectories` - Whether or not to show trajectories (defaults to true)
     - `true` or `false`
 
 ## FMSInfo
@@ -257,7 +262,7 @@ Displays the robot's rotation in the form of a compass-like circular dial.
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/d51547f5-b49a-4b45-96d7-29843d2536ba)
 
 ### Properties
-- `counter_clockwise_positive` - Weather or not the value of the Gyro is CCW+ (Defaults to false)
+- `counter_clockwise_positive` - Whether or not the value of the Gyro is CCW+ (Defaults to false)
      - `true` or `false`
 
 ## RobotPreferences
