@@ -86,6 +86,8 @@ Displays a Graph of how data has been changing over time. This can display a lin
     - If no value is provided, the graph will dynamically change the minimum Y value depending on the data the graph is displaying
 - `color` - The color of the line (defaults to light blue)
     - 32 bit int (format: 0xAARRGGBB)
+- `line_width` - The width of the line in pixels (defaults to 2.0)
+    - Positive decimal number
 
 #### 32 Bit int information
 - The value starts with 0x, and then the ARGB code
@@ -98,11 +100,11 @@ Displays a very large number that is color coded to how much time is left in a m
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/98403046-5319-4195-a5c5-4eb914999af2)
 
 ### Properties
-- `time_display_mode` - how the time should be displayed (defaults to "Minutes and Seconds")
+- `time_display_mode` - The format the time should be displayed in (defaults to "Minutes and Seconds")
     - `Minutes and Seconds` or `Seconds Only`
-- `red_start_time` - the time in seconds when the text will display in the color red (defaults to 15)
+- `red_start_time` - The time in seconds when the text will display in the color red (defaults to 15)
     - Whole number
-- `yellow_start_time` - the time in seconds when the text will display in the color yellow (defaults to 30)
+- `yellow_start_time` - The time in seconds when the text will display in the color yellow (defaults to 30)
     - Whole number
 
 ## Boolean Box
