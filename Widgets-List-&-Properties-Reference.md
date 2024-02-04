@@ -222,6 +222,12 @@ Displays the wheel rotation and velocity of a swerve drivetrain, along with the 
 ### Properties
 - `show_robot_rotation` - whether or not to rotate the robot in the widget (defaults to true)
     - `true` or `false`
+- `rotation_unit` - The unit to use for the rotation of the modules and robot (defaults to "Radians")
+    - Must be one of the following:
+        - `Radians`
+        - `Degrees`
+        - `Rotations`
+    - This option is not available on the YAGSL widget, as the units are handled automatically via Network Tables
 
 ## Encoder
 
