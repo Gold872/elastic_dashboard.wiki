@@ -32,6 +32,8 @@ Displays a number in the form of a slider. The slider can be dragged to edit the
     - Decimal number
 - `divisions` - The number of divisions between the minimum and maximum (defaults to 5)
     - Positive whole number
+- `publish_all` - Whether or not to publish the slider value when dragging (defaults to false)
+    - `true` or `false`
 
 ## Number Bar
 
@@ -213,7 +215,7 @@ Built from the WPILib DifferentialDrive ([Java](https://github.wpilib.org/allwpi
 
 _This is a custom widget, for code examples on how to display this, see [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples)_
 
-Displays the wheel rotation and velocity of a swerve drivetrain, along with the robot's rotation.
+Displays the wheel rotation and velocity of a swerve drivetrain, along with the robot's rotation. There is also a similar widget that can display data from any robot program using the YAGSL library more info in the [Custom Widget Examples](https://github.com/Gold872/elastic-dashboard/wiki/Custom-Widget-Examples) page.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/ccad02b1-665f-4531-aaa7-bc30d5d5a2f5)
 
