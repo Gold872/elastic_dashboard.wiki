@@ -43,3 +43,15 @@ Under `Network Tables Settings`, there will be several advanced settings allowin
 This gif is an example of how to add a widget. This adds a widget that displays the voltage, and changes a few of its settings.
 
 ![Adding Voltage Example](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/adding_voltage.gif)
+
+## Camera Streams
+
+Elastic only supports adding camera streams that are published to the RoboRIO's Camera Server. If you have a USB camera plugged into your RoboRIO, adding this line of code in your `robotInit()` method will allow you to add a camera stream to your dashboard.
+
+```java
+CameraServer.startAutomaticCapture();
+```
+
+To add a camera stream, navigate to the `CameraPublisher` table, and there will be different tables for different camera streams that can be viewed. Dragging one of these tables will create a Camera Stream widget that displays live video from the camera.
+
+![Adding Camera Stream](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/camera_stream.png)
