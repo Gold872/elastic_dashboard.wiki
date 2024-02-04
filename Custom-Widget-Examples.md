@@ -7,7 +7,7 @@ SmartDashboard.putString("Example Color", exampleColor.toHexString());
 
 ## SwerveDrive
 
-_Note: Velocity must be in meters per second, and angles must be in degrees and CCW+_
+_Note: Velocity must be in meters per second, and angles must be in either radians, degrees, or rotations, and CCW+_
 
 ```java
 SmartDashboard.putData("Swerve Drive", new Sendable() {
@@ -15,19 +15,19 @@ SmartDashboard.putData("Swerve Drive", new Sendable() {
   public void initSendable(SendableBuilder builder) {
     builder.setSmartDashboardType("SwerveDrive");
 
-    builder.addDoubleProperty("Front Left Angle", () -> frontLeftModule.getAngle().getDegrees(), null);
+    builder.addDoubleProperty("Front Left Angle", () -> frontLeftModule.getAngle().getRadians(), null);
     builder.addDoubleProperty("Front Left Velocity", () -> frontLeftModule.getVelocity(), null);
 
-    builder.addDoubleProperty("Front Right Angle", () -> frontRightModule.getAngle().getDegrees(), null);
+    builder.addDoubleProperty("Front Right Angle", () -> frontRightModule.getAngle().getRadians(), null);
     builder.addDoubleProperty("Front Right Velocity", () -> frontRightModule.getVelocity(), null);
 
-    builder.addDoubleProperty("Back Left Angle", () -> backLeftModule.getAngle().getDegrees(), null);
+    builder.addDoubleProperty("Back Left Angle", () -> backLeftModule.getAngle().getRadians(), null);
     builder.addDoubleProperty("Back Left Velocity", () -> backLeftModule.getVelocity(), null);
 
-    builder.addDoubleProperty("Back Right Angle", () -> backRightModule.getAngle().getDegrees(), null);
+    builder.addDoubleProperty("Back Right Angle", () -> backRightModule.getAngle().getRadians(), null);
     builder.addDoubleProperty("Back Right Velocity", () -> backRightModule.getVelocity(), null);
 
-    builder.addDoubleProperty("Robot Angle", () -> getRotation().getDegrees(), null);
+    builder.addDoubleProperty("Robot Angle", () -> getRotation().getRadians(), null);
   }
 });
 ```
