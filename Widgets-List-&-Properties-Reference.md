@@ -252,7 +252,7 @@ Built from the WPILib Field2d ([Java](https://github.wpilib.org/allwpilib/docs/r
         - Power Up
 - `robot_width` - The width of the robot in meters (defaults to 0.85)
     - Decimal number
-- `robot_height` - The length of the robot in meters (defaults to 0.85)
+- `robot_length` - The length of the robot in meters (defaults to 0.85)
     - Decimal number
 - `show_other_objects` - Whether or not to show other field objects that are not trajectories (defaults to true)
     - `true` or `false`
