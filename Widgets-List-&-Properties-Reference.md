@@ -19,6 +19,10 @@ Displays data in a text field. This text can be edited to update the data on Net
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/fc7023f6-68e4-4d5e-8d07-1fc54594fe30)
 
+### Properties
+- `show_submit_button` - Whether or not to show a button to publish the entered data to network tables (defaults to false)
+    - `true` or `false`
+
 ## Number Slider
 
 Displays a number in the form of a slider. The slider can be dragged to edit the value on Network Tables. It can be customized with different ranges and intervals. This supports the `double` data type.
@@ -222,6 +226,10 @@ Displays a list of all of the commands scheduled, along with their IDs and a but
 Displays a button to run a command.
 
 ![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/21bd1cc3-f3b7-48c5-a2a7-5913f0636abd)
+
+### Properties
+- `show_type` - Whether or not to show text that says the type of command (defaults to true)
+    - `true` or `false`
 
 ## Subsystem
 
