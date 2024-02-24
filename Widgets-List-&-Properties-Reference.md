@@ -71,6 +71,30 @@ Displays a yellow number bar with the V units next to it, which is particularly 
 - `orientation` - The bar's orientation (defaults to horizontal)
     - `horizontal` or `vertical` (String)
 
+## Radial Gauge
+
+Displays a number in a style similar to a car's speedometer.
+
+![image](https://github.com/Gold872/elastic-dashboard/assets/91761103/fd33250d-beb4-44ee-ae9b-96ff00d7b8c5)
+
+### Properties
+- `start_angle` - The angle (in degrees) to start at (defaults to -140.0)
+    - Decimal number
+- `end_angle` - The angle (in degrees) to end at (defaults to 140.0)
+    - Decimal number
+- `min_value` - The lowest value to display (defaults to 0.0)
+    - Decimal number
+- `max_value` - The highest value to display (defaults to 100.0)
+    - Decimal number
+- `number_of_labels` - The number of labels to display on the gauge (defaults to 8)
+    - Positive whole number
+- `wrap_value` - Whether or not to wrap the value between the min and max, particularly useful for displaying gyro values (defaults to false)
+    - `true` or `false`
+- `show_pointer` - Whether or not to show a needle pointing towards the value (defaults to true)
+    - `true` or `false`
+- `show_ticks` - Whether or not to show tick marks (defaults to true)
+    - `true` or `false`
+
 ## Graph
 
 Displays a Graph of how data has been changing over time. This can display a line in different colors and over different time intervals.
