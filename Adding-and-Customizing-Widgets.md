@@ -10,6 +10,10 @@ By clicking on each table name, you will reveal any sub-tables that Network Tabl
 
 ![Sub-Tables](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/dialog_expanded.png)
 
+To make finding the data you want to display easier, you can type a search query into the search box at the bottom of the dialog. This will only display values that match the search query.
+
+![Search Query](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/dialog_search.png)
+
 When you find the data for the widget you would like to add, simply click on it, and drag it to the location you want to place the widget. A red or green outline will appear indicating weather or not the location you are hovering on is a valid location.
 
 ![Dragging a Widget to the Grid](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/dialog_dragging.png)
@@ -43,6 +47,20 @@ Under `Network Tables Settings`, there will be several advanced settings allowin
 This gif is an example of how to add a widget. This adds a widget that displays the voltage, and changes a few of its settings.
 
 ![Adding Voltage Example](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/adding_widgets/adding_voltage.gif)
+
+## Copying and Pasting Widgets
+
+Elastic supports copying and pasting widgets and layouts between different tabs. When right clicking on a widget, there is an option to copy it to the clipboard.
+
+*Note: This is separate from the system clipboard*
+
+![Copying Widget](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/widget_copy_paste/copying_widget.png)
+
+Right clicking in an empty spot will show a button to paste the widget. This will attempt to insert the widget into the grid with the top left corner of the widget in the grid space that the cursor is hovering in. If the widget does not fit on the grid, then it will not paste.
+
+![Pasting Widget](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/widget_copy_paste/pasting_widget.png)
+
+![Widget After Pasting](https://github.com/Gold872/elastic-dashboard/blob/main/screenshots/widget_copy_paste/widget_after_pasting.png)
 
 ## Camera Streams
 
