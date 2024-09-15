@@ -7,3 +7,4 @@
 ## Additional Features & References
 * [All Widgets and Properties](https://github.com/Gold872/elastic-dashboard/wiki/Widgets-List-&-Properties-Reference)
 * [Shuffleboard API Integration](https://github.com/Gold872/elastic-dashboard/wiki/Shuffleboard-API-Integration)
+* ~~[Robot Notifications](https://github.com/Gold872/elastic-dashboard/wiki/Robot-Notifications-with-ElasticLib)~~
